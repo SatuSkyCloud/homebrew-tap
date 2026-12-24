@@ -2,26 +2,26 @@
 cask "satuctl" do
   binary "1ctl", target: "satuctl"
 
-  version "0.19.0"
+  version "0.20.0"
 
   on_macos do
     on_intel do
-      sha256 "e8dff16059a3f222ef238ce83816e75d486b7e1e7c58ca68e6320d55acdad2e3"
+      sha256 "297789679cd1104d9aa4f4989c9e59efe52af787fa7ef9046f3c01ccc2238366"
       url "https://github.com/satuskycloud/1ctl/releases/download/v#{version}/1ctl-#{version}-darwin-amd64.tar.gz"
     end
     on_arm do
-      sha256 "c9ca1005f882177b88763546bea997a2817cb9e33f7e5f7076171edf4d7a6a48"
+      sha256 "8981fd622796a80a0e7890159f86a118497402d591cea5b7f6ea643e294aa96b"
       url "https://github.com/satuskycloud/1ctl/releases/download/v#{version}/1ctl-#{version}-darwin-arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "eb85b28e9afb564ed7e77001731d2ae8b238215881c3a311432ea218f774490d"
+      sha256 "dabf32c244dcdda27e16a91f8d54040112e78b33f5ab9da0bc489597e404cc43"
       url "https://github.com/satuskycloud/1ctl/releases/download/v#{version}/1ctl-#{version}-linux-amd64.tar.gz"
     end
     on_arm do
-      sha256 "d0d8d6b39e7b863b49faf2cea27aef755b3708ed73ff1204b1fe67e0eeffb68c"
+      sha256 "884c2cf212411bb49d5b5ce5d9f47204038c320f18f6febcf68e2e062b51e5fa"
       url "https://github.com/satuskycloud/1ctl/releases/download/v#{version}/1ctl-#{version}-linux-arm64.tar.gz"
     end
   end
